@@ -8,9 +8,12 @@ public class Loading extends JFrame implements ActionListener
     private JProgressBar progressBar;
     private Timer timer;
     private int progress = 0;
-
-    public Loading() 
+    private String username;
+    
+    public Loading(String username) 
     {
+    	this.username = username;
+    	
         setTitle("Travel Management System - Loading");
         setSize(1920, 1080);
         setExtendedState(JFrame.MAXIMIZED_BOTH);
@@ -62,12 +65,12 @@ public class Loading extends JFrame implements ActionListener
         {
             timer.stop();
             setVisible(false);
-            new Dashboard(getName()).setVisible(true);
+            new Dashboard(username).setVisible(true);
         }
     }
 
     public static void main(String[] args) 
     {
-        new Loading();
+        new Loading("AwaranDobhal");
     }
 }

@@ -14,7 +14,7 @@ public class UpdateCustomer extends JFrame
     private JButton btnUpdate, btnBack;
 
     public UpdateCustomer(String username) 
-    {
+    {	
         setTitle("Travel Management System - Update Customer Details");
         setSize(1920, 1080);
         setExtendedState(JFrame.MAXIMIZED_BOTH);

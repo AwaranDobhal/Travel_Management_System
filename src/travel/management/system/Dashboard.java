@@ -20,14 +20,15 @@ public class Dashboard extends JFrame
         JLabel background = new JLabel(i3);
         background.setBounds(0, 0, 1920, 1080);
         add(background);
-        
         JLabel title = new JLabel("Travel Management System");
         title.setForeground(Color.WHITE);
         title.setFont(new Font("Tahoma", Font.BOLD, 50));
         title.setBounds(500, 60, 1200, 80);
         background.add(title);
+        
+        this.username = username;
 
-        JLabel status = new JLabel(" Welcome, GUEST ");
+        JLabel status = new JLabel(" Welcome,"+username);
         status.setForeground(Color.ORANGE);
         status.setFont(new Font("Tahoma", Font.PLAIN, 28));
         status.setBounds(1080, 700, 300, 30);

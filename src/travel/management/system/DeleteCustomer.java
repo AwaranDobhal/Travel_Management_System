@@ -143,6 +143,7 @@ public class DeleteCustomer extends JFrame
         btnBack.setFont(new Font("Segoe UI", Font.BOLD, 24));
         contentPane.add(btnBack);
 
+        tUsername.setText(username);
         populateCustomerData(username);
 
         btnDelete.addActionListener(e -> deleteCustomerDetails(username));
