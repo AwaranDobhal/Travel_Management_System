@@ -137,7 +137,7 @@ public class Login extends JFrame implements ActionListener
                 {
                     JOptionPane.showMessageDialog(null, "Login successful!");
                     setVisible(false);
-                    new Loading();
+                    new Loading(username);
                 } 
                 else 
                 {
